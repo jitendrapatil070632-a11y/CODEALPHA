@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Image Gallery</h2>
+
+<!-- Filter Buttons -->
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">animals</button>
+    <button onclick="filterImages('foods')">foods</button>
+
+    
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+    <!-- Nature -->
+    <img src="images/nature/n (1).jpg" class="nature" onclick="openLightbox(0)">
+    <img src="images/nature/n (2).jpg" class="nature" onclick="openLightbox(1)">
+    <img src="images/nature/n (3).jpg" class="nature" onclick="openLightbox(2)">
+    <img src="images/nature/n (4).jpg" class="nature" onclick="openLightbox(3)">
+    <img src="images/nature/n (5).jpg" class="nature" onclick="openLightbox(4)">
+    <img src="images/nature/n (6).jpg" class="nature" onclick="openLightbox(5)">
+    <img src="images/nature/n (7).jpg" class="nature" onclick="openLightbox(6)">
+    <img src="images/nature/n (8).jpg" class="nature" onclick="openLightbox(7)">
+
+    <!-- City -->
+    <img src="images/city/c (1).jpg" class="city" onclick="openLightbox(8)">
+    <img src="images/city/c (2).jpg" class="city" onclick="openLightbox(9)">
+    <img src="images/city/c (3).jpg" class="city" onclick="openLightbox(10)">
+    <img src="images/city/c (4).jpg" class="city" onclick="openLightbox(11)">
+    <img src="images/city/c (5).jpg" class="city" onclick="openLightbox(12)">
+    <img src="images/city/c (6).jpg" class="city" onclick="openLightbox(13)">
+    <img src="images/city/c (7).jpg" class="city" onclick="openLightbox(14)">
+    <img src="images/city/c (8).jpg" class="city" onclick="openLightbox(15)">
+
+    <!-- Animals -->
+    <img src="images/animals/a (1).jpg" class="animals" onclick="openLightbox(16)">
+    <img src="images/animals/a (2).jpg" class="animals" onclick="openLightbox(17)">
+    <img src="images/animals/a (3).jpg" class="animals" onclick="openLightbox(18)">
+    <img src="images/animals/a (4).jpg" class="animals" onclick="openLightbox(19)">
+    <img src="images/animals/a (5).jpg" class="animals" onclick="openLightbox(20)">
+    <img src="images/animals/a (6).jpg" class="animals" onclick="openLightbox(21)">
+    <img src="images/animals/a (7).jpg" class="animals" onclick="openLightbox(22)">
+    <img src="images/animals/a (8).jpg" class="animals" onclick="openLightbox(23)">
+    <img src="images/animals/a (9).jpg" class="animals" onclick="openLightbox(24)">
+    <img src="images/animals/a (10).jpg" class="animals" onclick="openLightbox(25)">
+
+    <!-- Food -->
+    <img src="images/foods/f (1).jpg" class="foods" onclick="openLightbox(26)">
+    <img src="images/foods/f (2).jpg" class="foods" onclick="openLightbox(27)">
+    <img src="images/foods/f (3).jpg" class="foods" onclick="openLightbox(28)">
+    <img src="images/foods/f (4).jpg" class="foods" onclick="openLightbox(29)">
+    <img src="images/foods/f (5).jpg" class="foods" onclick="openLightbox(30)">
+    <img src="images/foods/f (6).jpg" class="foods" onclick="openLightbox(31)">
+    <img src="images/foods/f (7).jpg" class="foods" onclick="openLightbox(32)">
+    <img src="images/foods/f (8).jpg" class="foods" onclick="openLightbox(33)">
+</div>
+
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <img id="lightbox-img">
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
